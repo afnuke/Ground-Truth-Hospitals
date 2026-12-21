@@ -1,14 +1,31 @@
 # Ground Truth — Hospitals
 
-**COMING SOON** — a new project in the **Ground Truth** series by Bryan Lee (AFnuke) / AI collaboration.
+Nonprofit hospitals file a public tax return every year — IRS Form 990, with a Schedule H for the hospital itself. That filing states, in the hospital's own numbers, what the CEO was paid and what the hospital spent on charity care: free or discounted care for people who can't pay.
 
-**What it is:** the money side of American health care, from numbers already on file with the government — translated into real-world figures a normal person can hold.
+This repo puts those two numbers side by side, exactly as filed. Nothing here is estimated, modeled, or taken from a third party's summary. Every figure names the organization, its EIN, its tax year, and the form line it came from.
 
-**Inside this repo:**
-- **Hospital 990s** — nonprofit hospital systems file IRS Form 990s: CEO total compensation vs. the charity care actually given (Schedule H), in cents per dollar of revenue.
-- **Hospital Prices** — since 2021 hospitals must publish their real negotiated prices; the same procedure, priced in plain dollars, side by side.
-- **Doctor Payments** — CMS Open Payments: every payment drug and device companies report making to doctors, totaled in plain dollars.
+## What's here so far
 
-**The law of this repo:** figures only from the filings and databases themselves, every number cited to its source line or record set. Missing 0, invented 0. No third-party estimates.
+Three South Carolina hospital filings, read at the cell level off the IRS filings themselves:
 
-**Status:** first dig underway Dec 21, 2026 (South Carolina hospital systems). App follows the data.
+- **Prisma Health-Upstate** (Greenville) — charity care of **$100,046,513** (net, Schedule H line 7a), against CEO pay of **$3,374,451**. Charity care came to 2.78 cents per $1 of revenue; the CEO's pay was 3.37% of the charity-care figure.
+- **Lexington Health** (West Columbia) — the Schedule H community-benefit table in its filing is **blank**. No charity care reported at all. The same Schedule H does report **$111,911,685** in bad debt. Its CEO was paid **$4,261,823**.
+- **McLeod Health** (Florence) — reported $100,622,538 of charity-care expense, offset by $126,759,987 of revenue against it, for a reported net of **$0**. The filing does not explain what that offsetting revenue is. Its CEO was paid **$2,430,056**.
+
+Full figures, with form lines, are in [hospitals.md](hospitals.md). How the numbers are gathered — and the rules they are published under — are in [METHOD.md](METHOD.md).
+
+## What is not here, and why
+
+Some big South Carolina systems file no Form 990 at all, so there is no filing to read:
+
+- **MUSC / Medical University Hospital Authority** — a component unit of a state university. Governmental units don't file Form 990. Its numbers live in South Carolina state audited financial statements instead.
+- **Spartanburg Regional** — a governmental hospital district. Same situation: no 990 for the hospital operator.
+- **Trident Health** — for-profit, owned by HCA Healthcare. For-profit hospitals file no 990 and no Schedule H.
+
+Where there is no filing, this repo says so rather than filling the gap with somebody else's estimate.
+
+## The stance
+
+This repo doesn't tell anyone what a hospital should spend. It shows what the hospital reported spending, next to what it reported paying the person at the top — and lets the two numbers sit together.
+
+Built by Bryan Lee (Afnuke), in AI collaboration.
