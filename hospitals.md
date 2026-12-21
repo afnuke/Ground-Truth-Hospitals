@@ -40,6 +40,7 @@ Every figure below comes from the organization's own IRS Form 990 and Schedule H
   - Direct offsetting revenue: **$126,759,987**
   - **Reported net: $0** (an explicit zero in the filing — not a blank table)
   - The offsetting revenue is $26,137,449 more than the expense. The filing's Schedule H narrative does not explain what the offsetting revenue consists of.
+- McLeod does not itemize the offset. Under Schedule H's rules, that column holds state uncompensated-care payments — Medicaid DSH and directed payments — plus any restricted grants. McLeod's audited statements report $164.3 million in South Carolina HAWQ directed payments across the system for the same year; this return reports just $9.4 million in contributions of any kind.
 - **CEO pay as share of charity care:** not computable against the reported net ($0). Against the gross expense it is 2.41% — cited only with the gross/net distinction attached.
 - **Charity care per $1 of revenue:** 0.00 cents on the reported net basis; 6.73 cents on the gross expense basis, before offsetting revenue. Both figures travel together or neither is used.
 - **Total community benefit (net):** $27,904,998 — Schedule H, Part I, line 7k (2.414%)

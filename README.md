@@ -1,5 +1,9 @@
 # Ground Truth — Hospitals
 
+<iframe width="315" height="560" src="https://www.youtube.com/embed/tzoA480aBsE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+Watch on YouTube: https://youtube.com/shorts/tzoA480aBsE
+
 Nonprofit hospitals file a public tax return every year — IRS Form 990, with a Schedule H for the hospital itself. That filing states, in the hospital's own numbers, what the CEO was paid and what the hospital spent on charity care: free or discounted care for people who can't pay.
 
 This repo puts those two numbers side by side, exactly as filed. Nothing here is estimated, modeled, or taken from a third party's summary. Every figure names the organization, its EIN, its tax year, and the form line it came from.
